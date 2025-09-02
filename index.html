@@ -1,0 +1,141 @@
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>João Vitor Santos Carvalho - Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header class="header">
+        <nav class="nav">
+            <h1 class="logo">João Vitor</h1>
+            <div class="nav-links">
+                <a href="#inicio" class="nav-link">Início</a>
+                <a href="#sobre" class="nav-link">Sobre mim</a>
+                <a href="#contato" class="nav-link">Contato</a>
+            </div>
+            <div class="mobile-menu" id="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Seção Início -->
+    <section id="inicio" class="section inicio-section">
+        <div class="container">
+            <div class="inicio-content">
+                <div class="text-content">
+                    <h2 class="greeting">Olá, eu sou</h2>
+                    <h3 class="name">João Vitor Santos Carvalho</h3>
+                </div>
+                <div class="image-content">
+                    <div class="profile-image">
+                        <img src="IMG-20250816-WA0034.jpg" alt="João Vitor Santos Carvalho" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Sobre -->
+    <section id="sobre" class="section sobre-section">
+        <div class="container">
+            <div class="sobre-content">
+                <div class="image-content">
+                    <div class="about-image">
+                        <img src="IMG-20250816-WA0034.jpg" alt="João Vitor Santos Carvalho" />
+                    </div>
+                </div>
+                <div class="text-content">
+                    <div class="about-text">
+                        <p>
+                            Olá! Meu nome é João Vitor Santos Carvalho, 
+                            sou DESENVOLVEDOR e tenho bons 
+                            conhecimentos como análise de problemas, 
+                            mapeamento de processos, programação e 
+                            conhecimento em estudar tecnologias.
+                        </p>
+                        <p>
+                            Atualmente, estou me dedicando aos estudos e 
+                            aperfeiçoamento constante nas melhores práticas, 
+                            linguagens e tecnologias do mercado. Tenho experiência 
+                            e gosto de explorar formas de criar algo bem 
+                            estruturado e eficiente tecnicamente, além 
+                            de ser acessível para o maior número possível 
+                            de pessoas. Busco sempre entregar as melhores 
+                            soluções e me preparar para a revolução de 
+                            amanhã no Brasil e TI.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Contato -->
+    <section id="contato" class="section contato-section">
+        <div class="container">
+            <div class="contato-content">
+                <!-- Formulário -->
+                <div class="form-container">
+                    <div class="form-card">
+                        <h3>Envie uma mensagem</h3>
+                        <form id="contact-form">
+                            <div class="form-group">
+                                <label for="name">Nome</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Assunto</label>
+                                <input type="text" id="subject" name="subject" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Mensagem</label>
+                                <textarea id="message" name="message" required></textarea>
+                            </div>
+                            <button type="submit" class="submit-btn">Enviar</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Informações de Contato -->
+                <div class="info-container">
+                    <div class="info-card">
+                        <h3>Informações de contato</h3>
+                        <div class="contact-info">
+                            <div class="info-item">
+                                <h4>Telefone</h4>
+                                <p>55+ (31) 99790-7635</p>
+                            </div>
+                            <div class="info-item">
+                                <h4>Email</h4>
+                                <p>joaovitorjv2204@gmail.com</p>
+                            </div>
+                            <div class="info-item">
+                                <h4>Endereço</h4>
+                                <p>Minas Gerais - BH</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mobile Navigation -->
+    <nav class="mobile-nav" id="mobile-nav">
+        <a href="#inicio" class="mobile-nav-link">Início</a>
+        <a href="#sobre" class="mobile-nav-link">Sobre mim</a>
+        <a href="#contato" class="mobile-nav-link">Contato</a>
+    </nav>
+
+    <script src="scripts/script.js"></script>
+</body>
+</html>
